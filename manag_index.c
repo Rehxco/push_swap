@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/13 19:00:50 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/16 18:32:15 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/18 15:26:34 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -48,6 +48,7 @@ t_stack	*min_value(t_stack *stack)
 	}
 	return (min);
 }
+
 void	assign_index(t_stack *stack)
 {
 	t_stack	*tmp;
