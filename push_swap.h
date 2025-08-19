@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/08 18:55:16 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/13 15:41:55 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/19 19:46:19 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -31,7 +31,7 @@ typedef struct s_stack
 {
 	int				value;
 	int				index;
-	struct t_stack	*next;
+	struct s_stack	*next;
 }					t_stack;
 
 #endif
