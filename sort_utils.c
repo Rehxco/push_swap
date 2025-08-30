@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/20 16:50:19 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/22 19:44:38 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/26 16:03:34 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ t_stack	*min_value(t_stack **a)
 	t_stack	*min;
 	t_stack	*tmp;
 
-	min = (*a)->value;
+	min = *a;
 	tmp = *a;
 	while (tmp != NULL)
 	{

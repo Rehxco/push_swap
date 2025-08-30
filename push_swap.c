@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/04 15:38:35 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/13 17:06:44 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/26 20:31:46 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -40,9 +40,6 @@ void	free_stack(t_stack *stack)
 
 void	exit_error(t_stack *a, t_stack *b, char **split)
 {
-	int	i;
-
-	i = 0;
 	write(2, "Error\n", 6);
 	free_stack(a);
 	free_stack(b);

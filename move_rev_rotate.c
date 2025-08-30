@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/19 18:54:55 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/22 19:43:53 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/26 20:38:12 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -33,7 +33,7 @@ void	rra(t_stack **a)
 	if (*a == NULL || (*a)->next == NULL)
 		return ;
 	rev_rotate_ab(a);
-	write(1, "rra\n", 3);
+	write(1, "rra\n", 4);
 }
 
 void	rrb(t_stack **b)
@@ -41,12 +41,12 @@ void	rrb(t_stack **b)
 	if (*b == NULL || (*b)->next == NULL)
 		return ;
 	rev_rotate_ab(b);
-	write(1, "rrb\n", 3);
+	write(1, "rrb\n", 4);
 }
 
 void	rrr(t_stack **a, t_stack **b)
 {
 	rev_rotate_ab(a);
 	rev_rotate_ab(b);
-	write(1, "rrr\n", 3);
+	write(1, "rrr\n", 4);
 }

@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/05/19 15:04:56 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/11 14:07:50 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/27 15:25:15 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -91,7 +91,7 @@ char	**ft_split(char const *str, char sep)
 		{
 			tab[i] = ft_fill_word(str, sep);
 			if (tab[i] == NULL)
-				ft_free_all(tab);
+				return (ft_free_all(tab), NULL);
 			str = str + ft_strlen(tab[i] + 1);
 			i++;
 		}

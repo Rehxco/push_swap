@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/13 17:05:02 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/13 17:07:16 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/27 15:34:11 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,19 +20,19 @@ char	**split_args(int ac, char **av)
 	i = 0;
 	if (ac == 2)
 	{
-		tab_args = ft_split(av[1], " ");
+		tab_args = ft_split(av[1], ' ');
 		return (tab_args);
 	}
 	if (ac > 2)
 	{
-		i = 1;
 		tab_args = malloc(sizeof(char *) * ac);
 		if (!tab_args)
 			return (NULL);
-		while (i < ac)
+		while (++i < ac)
 		{
 			tab_args[i - 1] = strdup(av[i]);
-			i++;
+			if (!tab_args[i - 1])
+				return (free_split(tab_args), NULL);
 		}
 		tab_args[i - 1] = NULL;
 		return (tab_args);

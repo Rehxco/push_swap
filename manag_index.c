@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/13 19:00:50 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/18 15:26:34 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/26 21:19:12 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,7 +27,7 @@ int	stack_size(t_stack *stack)
 	return (i);
 }
 
-t_stack	*min_value(t_stack *stack)
+t_stack	*min_value_index(t_stack *stack)
 {
 	t_stack	*tmp;
 	t_stack	*min;
@@ -51,18 +51,15 @@ t_stack	*min_value(t_stack *stack)
 
 void	assign_index(t_stack *stack)
 {
-	t_stack	*tmp;
 	int		i;
+	t_stack	*min;
 
 	i = 0;
-	tmp = stack;
-	while (tmp != NULL)
+	min = min_value_index(stack);
+	while (min != NULL)
 	{
-		tmp = min_value(stack);
-		if (tmp == NULL)
-			exit(EXIT_FAILURE);
-		tmp->index = i;
+		min->index = i;
 		i++;
-		tmp = stack;
+		min = min_value_index(stack);
 	}
 }

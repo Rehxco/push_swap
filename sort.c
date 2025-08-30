@@ -6,7 +6,7 @@
 /*   By: sbrochar <sbrochar@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/08/22 19:42:24 by sbrochar          #+#    #+#             */
-/*   Updated: 2025/08/22 19:45:04 by sbrochar         ###   ########.fr       */
+/*   Updated: 2025/08/26 20:46:38 by sbrochar         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -58,10 +58,9 @@ void	sort_three(t_stack **a)
 
 void	sort_four_n_five(t_stack **a, t_stack **b)
 {
-	int		nb_arg;
-	t_stack	*min;
-	int		pos;
-	int		i;
+	int	nb_arg;
+	int	pos;
+	int	i;
 
 	if (*a == NULL || (*a)->next == NULL)
 		return ;
@@ -69,12 +68,14 @@ void	sort_four_n_five(t_stack **a, t_stack **b)
 	i = nb_arg - 3;
 	while (i--)
 	{
-		min = min_value(a);
-		pos = where_is_min(a);
-		if (pos < nb_arg / 2)
-			ra(a);
-		else
-			rra(a);
+		while ((*a)->value != min_value(a)->value)
+		{
+			pos = where_is_min(a);
+			if (pos < nb_arg / 2)
+				ra(a);
+			else
+				rra(a);
+		}
 		pb(a, b);
 	}
 	sort_three(a);

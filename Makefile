@@ -1,8 +1,22 @@
-NAME = push_swap.a
+NAME = push_swap
 
 HEADER = push_swap.h 
 
-SOURCES = push_swap.c
+SOURCES = push_swap.c \
+		ft_split.c \
+		manag_index.c \
+		move_push.c \
+		move_rev_rotate.c \
+		move_rotate.c \
+		move_swap.c \
+		parsing_1.c \
+		parsing.c \
+		sort_utils.c \
+		sort.c \
+		sort_radix.c \
+		main.c \
+		ft_split_utils.c
+
 
 OBJECTS = $(SOURCES:.c=.o)
 
@@ -10,14 +24,12 @@ CC = cc
 
 CFLAGS = -Wall -Wextra -Werror
 
-AR = ar rcs
-
 RM = rm -f
 
 all: $(NAME)
 
 $(NAME): $(OBJECTS)
-	$(AR) $(NAME) $(OBJECTS)
+	$(CC) $(CFLAGS) -o $(NAME) $(OBJECTS)
 
 %.o: %.c $(HEADER)
 	$(CC) $(CFLAGS) -c $< -o $@
